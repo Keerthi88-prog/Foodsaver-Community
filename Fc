@@ -1,0 +1,74 @@
+import React from "react";
+
+
+export default function FoodSaverWebsite() {
+return (
+<div className="min-h-screen bg-gray-50 text-gray-800">
+<header className="bg-green-600 text-white p-6 shadow">
+<h1 className="text-3xl font-bold">FoodSaver Community</h1>
+<p className="text-sm mt-1">No food waste • Community functions • Shared meals</p>
+</header>
+
+
+<main className="p-6 max-w-6xl mx-auto">
+<section className="mb-10">
+<h2 className="text-2xl font-semibold mb-2">Why FoodSaver?</h2>
+<p>
+FoodSaver helps people organize community functions and events so that surplus food is
+shared responsibly with subscribers, avoiding food wastage and helping society.
+</p>
+</section>
+
+
+<section className="mb-10 grid md:grid-cols-3 gap-6">
+<div className="bg-white p-5 rounded-2xl shadow">
+<h3 className="font-semibold text-lg">Post a Function</h3>
+<p className="text-sm mt-2">
+Hosting a function? Post details like date, location, and food availability so
+subscribers can attend.
+</p>
+</div>
+<div className="bg-white p-5 rounded-2xl shadow">
+<h3 className="font-semibold text-lg">Subscribe</h3>
+<p className="text-sm mt-2">
+Users subscribe to receive notifications about nearby functions and community meals.
+</p>
+</div>
+<div className="bg-white p-5 rounded-2xl shadow">
+<h3 className="font-semibold text-lg">No Food Waste</h3>
+<p className="text-sm mt-2">
+Extra food is shared instead of wasted, helping both people and the environment.
+</p>
+</div>
+</section>
+
+
+<section className="mb-10">
+<h2 className="text-2xl font-semibold mb-4">Upcoming Community Functions</h2>
+<div className="bg-white p-6 rounded-2xl shadow">
+<p className="text-sm text-gray-500">(Demo listing)</p>
+<ul className="mt-3 space-y-2">
+<li>🍽️ Wedding Function – Hyderabad – 20 Jan</li>
+<li>🎉 Birthday Community Lunch – Secunderabad – 22 Jan</li>
+<li>🙏 Temple Annadanam – Daily</li>
+</ul>
+</div>
+</section>
+
+
+<section className="text-center">
+<h2 className="text-xl font-semibold">Want to host or attend?</h2>
+<p className="mt-2">Subscribe to FoodSaver and help reduce food waste.</p>
+<button className="mt-4 bg-green-600 text-white px-6 py-2 rounded-2xl shadow">
+Subscribe Now
+</button>
+</section>
+</main>
+
+
+<footer className="bg-gray-800 text-white text-center p-4 mt-10">
+<p className="text-sm">© 2026 FoodSaver Community • Built for social good</p>
+</footer>
+</div>
+);
+}
